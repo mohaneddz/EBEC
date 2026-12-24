@@ -5,6 +5,8 @@
     EBEC - ENSIA’s Business & Entrepreneurship Club
 </h1>
 
+**Documentation:** [docs.mohaned.space/ebec](https://docs.mohaned.space/ebec)
+
 A modern, fast, fully responsive fullstack web application for the **ENSIA Business & Entrepreneurship Club (EBEC)**.
 Designed to showcase the club’s departments, events, flagship initiatives, leadership team, and entrepreneurship-focused activities—with optimized navigation, sharp visuals, and an SEO-first architecture.
 
